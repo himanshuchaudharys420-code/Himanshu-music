@@ -27,7 +27,7 @@ API_ID = int(getenv("API_ID", 38202938))
 API_HASH = getenv("API_HASH", "da600db56949337e7131535fbf299862")
 
 # Get your token from @BotFather on Telegram.
-BOT_TOKEN = getenv("BOT_TOKEN", "9248902465:AAFzCrh_SgpuawsyjV8lFs-EnYmoATxXtss")
+BOT_TOKEN = getenv("BOT_TOKEN", "9016874440:AAGX6Z-ZXi4uXioyHw0INqWzE5To1lKiYvw")
 
 # Get your mongo url from cloud.mongodb.com
 MONGO_DB_URI = getenv(
@@ -41,11 +41,11 @@ DURATION_LIMIT_MIN = int(getenv("DURATION_LIMIT", 600))
 ADS_MODE = getenv("ADS_MODE", None)
 
 # Chat id of a group for logging bot's activities
-LOGGER_ID = int(getenv("LOGGER_ID", -1004444265125))
+LOGGER_ID = int(getenv("LOGGER_ID", -1005851342404))
 
 DEBUG_IGNORE_LOG = True
 # Get this value from  on Telegram by /id
-OWNER_ID = int(getenv("OWNER_ID", 8755911692))
+OWNER_ID = int(getenv("OWNER_ID", 8816528707))
 
 ## Fill these variables if you're deploying on heroku.
 # Your heroku app name
@@ -59,8 +59,8 @@ GIT_TOKEN = getenv(
     "GIT_TOKEN", None
 )  # Fill this variable if your upstream repository is private
 
-SUPPORT_CHANNEL = getenv("SUPPORT_CHANNEL", "https://t.me/himanshu_official1")
-SUPPORT_CHAT = getenv("SUPPORT_CHAT", "https://t.me/Ethical_hacker1232")
+SUPPORT_CHANNEL = getenv("SUPPORT_CHANNEL", "https://t.me/HIMANSHU_OFFICIAL_3")
+SUPPORT_CHAT = getenv("SUPPORT_CHAT", "https://t.me/himanshu_Developer1")
 
 # Set this to True if you want the assistant to automatically leave chats after an interval
 AUTO_LEAVING_ASSISTANT = bool(getenv("AUTO_LEAVING_ASSISTANT", None))
